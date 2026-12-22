@@ -16,7 +16,7 @@ default, Refinery uses the `show` action of the `Refinery::PagesController` to r
 
 This is rather advanced magic, and in some circumstances, this automatic rendering does not serve well -- or we might need to wrap content inside an element. In this case, when we are customizing the rendering of only the page, not the header or footer or actual site layout, it is appropriate to enable Refinery's custom view templates.
 
-Likewise, on some pages, we might prefer to wrap the content of a page inside a different layout, one where the header, footer, or other sections are laid out differently. In this case, it's appropropriate to enable Refinery's custom layout templates.
+Likewise, on some pages, we might prefer to wrap the content of a page inside a different layout, one where the header, footer, or other sections are laid out differently. In this case, it's appropriate to enable Refinery's custom layout templates.
 
 ## Using Custom View Templates
 
